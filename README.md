@@ -26,4 +26,4 @@ I like turning messy business problems into clear numbers and dashboards people 
 - **Head of Organisational Synergy, Youth Policy Forum** · coordinated 12+ policy teams
 
 ### Get in touch
-[LinkedIn](https://www.linkedin.com/in/mahpara-nuren-ishfer-094490201) · Open to graduate and junior analyst roles in Melbourne
+[LinkedIn](https://www.linkedin.com/in/mahpara-ishfer/) · Open to graduate and junior analyst roles in Melbourne
