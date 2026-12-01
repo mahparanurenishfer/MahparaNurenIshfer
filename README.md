@@ -22,7 +22,7 @@ I like turning messy business problems into clear numbers and dashboards people 
 ### Experience in brief
 - **Analytics Consultant (Capstone), National Australia Bank** · 2026
 - **Retail Consultant, The Shoe Group** · Mar 2025 to present
-- **Retail Sales Consultant, David Jones** · Oct 2023 to 2025
+- **Retail Sales Consultant, David Jones** · Oct 2023 to Apr 2025
 - **Head of Organisational Synergy, Youth Policy Forum** · coordinated 12+ policy teams
 
 ### Get in touch
