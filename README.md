@@ -13,6 +13,7 @@ I like turning messy business problems into clear numbers and dashboards people 
 ### Projects
 | Project | What it shows | Tools |
 |---|---|---|
+| [Retail customer segmentation](https://github.com/mahparanurenishfer/retail-customer-segmentation) | SQL + Python analysis of 1M transactions: RFM segments, cohort retention, win-back targets | SQL, Python, pandas |
 | [REVERSEE: returns & circular-economy analytics](https://github.com/mahparanurenishfer/reversee-returns-analytics) | Built the Power BI layer for a reverse-logistics platform: star schema, DAX KPIs, partner SLA tracking, ROI case | Power BI, DAX, Power Query |
 | [Coles smart grocery supply chain](https://github.com/mahparanurenishfer/coles-smart-supply-chain) | Case study of Coles' Ocado + WITRON automation: pain points, data flows, KPIs, risks | Business analysis, research |
 | [Kangaroo collision predictor](https://github.com/mahparanurenishfer/kangaroo-collision-predictor) | Product concept using RACV/AAMI claims data to size a road-safety opportunity and design an AI risk engine | Market sizing, data storytelling |
