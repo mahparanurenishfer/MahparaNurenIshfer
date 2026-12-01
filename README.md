@@ -5,10 +5,10 @@
 I like turning messy business problems into clear numbers and dashboards people can act on. Before analytics I managed a department at David Jones, so I think about data the way a manager uses it: what changed, why, and what to do next.
 
 ### What I work with
-**BI & analysis:** Power BI (Power Query, DAX, star schemas, RLS) · Tableau · Advanced Excel · SQL (PostgreSQL)
-**Programming:** Python (pandas, NumPy, Matplotlib) · Jupyter · regression & classification · EDA
-**Business analysis:** requirements · data modelling · UML · Agile · Jira · Confluence · Salesforce CRM
-**Salesforce:** [Trailhead profile](https://www.salesforce.com/trailblazer/cx30tql6vniu07kh2u): Adventurer rank · 15 badges · 13,650 points · Salesforce CRM
+- **BI & analysis:** Power BI (Power Query, DAX, star schemas, RLS) · Tableau · Advanced Excel · SQL (PostgreSQL)
+- **Programming:** Python (pandas, NumPy, Matplotlib) · Jupyter · regression & classification · EDA
+- **Business analysis:** requirements · data modelling · UML · Agile · Jira · Confluence
+- **Salesforce:** Salesforce CRM · [Trailhead profile](https://www.salesforce.com/trailblazer/cx30tql6vniu07kh2u): Adventurer rank, 15 badges, 13,650 points
 
 ### Projects
 | Project | What it shows | Tools |
