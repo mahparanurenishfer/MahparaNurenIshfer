@@ -2,7 +2,7 @@
 
 **Business Analytics graduate (La Trobe University, 2026) based in Melbourne, looking for a graduate Data, Business or BI Analyst role.**
 
-I like turning messy business problems into clear numbers and dashboards people can act on. Before analytics I managed a department at David Jones, so I think about data the way a manager uses it: what changed, why, and what to do next.
+I like turning messy business problems into clear numbers and dashboards people can act on. Years of working on the retail floor at David Jones and The Shoe Group taught me to think about data the way a business uses it: what changed, why, and what to do next.
 
 ### What I work with
 - **BI & analysis:** Power BI (Power Query, DAX, star schemas, RLS) · Tableau · Advanced Excel · SQL (PostgreSQL)
@@ -21,7 +21,8 @@ I like turning messy business problems into clear numbers and dashboards people 
 
 ### Experience in brief
 - **Analytics Consultant (Capstone), National Australia Bank** · 2026
-- **Department Manager, David Jones** · promoted within about a year
+- **Retail Consultant, The Shoe Group** · Mar 2025 to present
+- **Retail Sales Assistant, David Jones** · 2023 to 2025
 - **Head of Organisational Synergy, Youth Policy Forum** · coordinated 12+ policy teams
 
 ### Get in touch
